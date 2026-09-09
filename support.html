@@ -1,0 +1,237 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Support — Densify</title>
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      font-size: 16px;
+      line-height: 1.7;
+      color: #1a1a2e;
+      background: #f8f9fc;
+    }
+
+    header {
+      background: #082243;
+      color: white;
+      padding: 48px 24px 40px;
+      text-align: center;
+    }
+
+    header h1 {
+      font-size: 28px;
+      font-weight: 700;
+      letter-spacing: -0.5px;
+      margin-bottom: 8px;
+    }
+
+    header p {
+      font-size: 14px;
+      opacity: 0.7;
+    }
+
+    .lang-toggle {
+      display: flex;
+      justify-content: center;
+      gap: 12px;
+      margin-top: 24px;
+    }
+
+    .lang-toggle a {
+      color: white;
+      text-decoration: none;
+      font-size: 13px;
+      font-weight: 600;
+      padding: 6px 16px;
+      border: 1px solid rgba(255,255,255,0.4);
+      border-radius: 20px;
+      transition: background 0.2s;
+    }
+
+    .lang-toggle a:hover,
+    .lang-toggle a.active {
+      background: rgba(255,255,255,0.2);
+    }
+
+    .container {
+      max-width: 760px;
+      margin: 0 auto;
+      padding: 48px 24px 80px;
+    }
+
+    section {
+      display: none;
+    }
+
+    section.active {
+      display: block;
+    }
+
+    h2 {
+      font-size: 20px;
+      font-weight: 700;
+      color: #082243;
+      margin-top: 40px;
+      margin-bottom: 12px;
+      padding-bottom: 8px;
+      border-bottom: 2px solid #e2e8f0;
+    }
+
+    h3 {
+      font-size: 16px;
+      font-weight: 600;
+      color: #082243;
+      margin-top: 24px;
+      margin-bottom: 8px;
+    }
+
+    p {
+      margin-bottom: 12px;
+      color: #374151;
+    }
+
+    ul {
+      padding-left: 20px;
+      margin-bottom: 12px;
+      color: #374151;
+    }
+
+    ul li {
+      margin-bottom: 6px;
+    }
+
+    strong {
+      color: #082243;
+    }
+
+    a {
+      color: #0b5cad;
+    }
+
+    .contact-box {
+      background: #eaf2fb;
+      border-left: 4px solid #0b5cad;
+      padding: 16px 20px;
+      border-radius: 0 8px 8px 0;
+      margin-top: 8px;
+    }
+
+    .contact-box p {
+      margin: 0 0 4px;
+      color: #0c2d52;
+    }
+
+    .contact-box a {
+      font-weight: 700;
+      font-size: 17px;
+    }
+
+    footer {
+      text-align: center;
+      font-size: 13px;
+      color: #9ca3af;
+      padding: 32px 24px;
+      border-top: 1px solid #e5e7eb;
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <h1>Densify — Support</h1>
+  <p>Instituto Manincor Technology</p>
+  <div class="lang-toggle">
+    <a href="#" class="active" id="btn-en" onclick="setLang('en'); return false;">English</a>
+    <a href="#" id="btn-pt" onclick="setLang('pt'); return false;">Português</a>
+  </div>
+</header>
+
+<div class="container">
+
+  <!-- ───────── ENGLISH ───────── -->
+  <section id="lang-en" class="active">
+
+    <p style="margin-top:0; color:#6b7280; font-size:14px;">Last updated: September 9, 2026</p>
+
+    <h2>About Densify</h2>
+    <p><strong>Densify</strong> is a clinical hair analysis platform for hair transplant specialist doctors. Photograph the scalp, calibrate the image scale, draw regions of interest, and get the area in cm² and the estimated follicular units for surgical planning — with patient records, analysis history, and shareable PDF reports.</p>
+
+    <h2>Contact Us</h2>
+    <div class="contact-box">
+      <p>📧 <a href="mailto:gianmanincor@gmail.com">gianmanincor@gmail.com</a></p>
+      <p>We reply within 2 business days.</p>
+    </div>
+
+    <h2>Frequently Asked Questions</h2>
+
+    <h3>I forgot my password. What now?</h3>
+    <p>On the login screen, tap <strong>"Forgot my password"</strong> and enter your email address. You will receive a link to create a new password.</p>
+
+    <h3>Is Densify paid?</h3>
+    <p>During the launch period, all features are available <strong>free of charge</strong>. When subscriptions are activated, pricing and conditions will be shown in the app in advance.</p>
+
+    <h3>How do I generate the PDF report of an analysis?</h3>
+    <p>Open the analysis in your <strong>History</strong> and tap to generate the report. The PDF can be shared directly from the app.</p>
+
+    <h3>How do I delete my account and my data?</h3>
+    <p>In the app: <strong>Profile → account deletion section</strong>. Deletion is permanent and removes your data, including patients and analyses.</p>
+
+    <h2>Privacy</h2>
+    <p>See our <a href="privacy-policy.html">Privacy Policy</a> to learn how we handle your data.</p>
+
+  </section>
+
+  <!-- ───────── PORTUGUÊS ───────── -->
+  <section id="lang-pt">
+
+    <p style="margin-top:0; color:#6b7280; font-size:14px;">Última atualização: 9 de setembro de 2026</p>
+
+    <h2>Sobre o Densify</h2>
+    <p>O <strong>Densify</strong> é uma plataforma clínica de análise capilar para médicos especialistas em transplante capilar. Fotografe o couro cabeludo, calibre a escala da imagem, desenhe regiões de interesse e obtenha a área em cm² e a estimativa de unidades foliculares para o planejamento cirúrgico — com cadastro de pacientes, histórico de análises e relatórios em PDF compartilháveis.</p>
+
+    <h2>Fale Conosco</h2>
+    <div class="contact-box">
+      <p>📧 <a href="mailto:gianmanincor@gmail.com">gianmanincor@gmail.com</a></p>
+      <p>Respondemos em até 2 dias úteis.</p>
+    </div>
+
+    <h2>Perguntas Frequentes</h2>
+
+    <h3>Esqueci minha senha. E agora?</h3>
+    <p>Na tela de login, toque em <strong>"Esqueci minha senha"</strong> e informe seu e-mail. Você receberá um link para criar uma nova senha.</p>
+
+    <h3>O Densify é pago?</h3>
+    <p>Durante o período de lançamento, todos os recursos estão liberados <strong>gratuitamente</strong>. Quando a assinatura for ativada, os valores e condições serão exibidos no app com antecedência.</p>
+
+    <h3>Como gero o relatório em PDF de uma análise?</h3>
+    <p>Abra a análise no <strong>Histórico</strong> e toque para gerar o relatório. O PDF pode ser compartilhado direto do app.</p>
+
+    <h3>Como excluo minha conta e meus dados?</h3>
+    <p>No app: <strong>Perfil → seção de exclusão de conta</strong>. A exclusão é permanente e remove seus dados, incluindo pacientes e análises.</p>
+
+    <h2>Privacidade</h2>
+    <p>Consulte nossa <a href="privacy-policy.html">Política de Privacidade</a> para saber como tratamos seus dados.</p>
+
+  </section>
+
+</div>
+
+<footer>
+  <p>© 2026 Instituto Manincor Technology. All rights reserved.</p>
+</footer>
+
+<script>
+  function setLang(lang) {
+    document.getElementById('lang-en').classList.toggle('active', lang === 'en');
+    document.getElementById('lang-pt').classList.toggle('active', lang === 'pt');
+    document.getElementById('btn-en').classList.toggle('active', lang === 'en');
+    document.getElementById('btn-pt').classList.toggle('active', lang === 'pt');
+  }
+</script>
+
+</body>
+</html>
